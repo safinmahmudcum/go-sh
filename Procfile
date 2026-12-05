@@ -1,0 +1,1 @@
+web: ./shopify_checker
