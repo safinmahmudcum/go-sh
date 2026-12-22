@@ -1644,7 +1644,6 @@ func processCardFull(cc, mes, ano, cvv, siteURL string, prodOverride *ProductRes
 			"deliveryLines":                 buildDeliveryLines(requiresShipping),
 			"noDeliveryRequired":            noDeliveryReq,
 			"useProgressiveRates":           false,
-			"prefetchShippingRatesStrategy": nil,
 			"supportsSplitShipping":         true,
 		},
 		"deliveryExpectations": map[string]interface{}{"deliveryExpectationLines": []interface{}{}},
@@ -1888,7 +1887,6 @@ func processCardFull(cc, mes, ano, cvv, siteURL string, prodOverride *ProductRes
 			}},
 			"noDeliveryRequired":            []interface{}{},
 			"useProgressiveRates":           false,
-			"prefetchShippingRatesStrategy": nil,
 			"supportsSplitShipping":         true,
 		}
 	} else {
@@ -2338,7 +2336,6 @@ func processCardFull(cc, mes, ano, cvv, siteURL string, prodOverride *ProductRes
 			}},
 			"noDeliveryRequired":            []interface{}{},
 			"useProgressiveRates":           false,
-			"prefetchShippingRatesStrategy": nil,
 			"supportsSplitShipping":         true,
 		}
 	} else {
@@ -2366,7 +2363,6 @@ func processCardFull(cc, mes, ano, cvv, siteURL string, prodOverride *ProductRes
 			}},
 			"noDeliveryRequired":            []interface{}{},
 			"useProgressiveRates":           true,
-			"prefetchShippingRatesStrategy": nil,
 			"supportsSplitShipping":         true,
 		}
 	}
@@ -2699,7 +2695,6 @@ func processCardFull(cc, mes, ano, cvv, siteURL string, prodOverride *ProductRes
 								}},
 								"noDeliveryRequired":            []interface{}{},
 								"useProgressiveRates":           false,
-								"prefetchShippingRatesStrategy": nil,
 								"supportsSplitShipping":         true,
 							},
 							"deliveryExpectations":  map[string]interface{}{"deliveryExpectationLines": []interface{}{}},
@@ -2749,7 +2744,6 @@ func processCardFull(cc, mes, ano, cvv, siteURL string, prodOverride *ProductRes
 							}},
 							"noDeliveryRequired":            []interface{}{},
 							"useProgressiveRates":           false,
-							"prefetchShippingRatesStrategy": nil,
 							"supportsSplitShipping":         true,
 						}
 					}
@@ -2814,7 +2808,6 @@ func processCardFull(cc, mes, ano, cvv, siteURL string, prodOverride *ProductRes
 							}},
 							"noDeliveryRequired":            []interface{}{},
 							"useProgressiveRates":           false,
-							"prefetchShippingRatesStrategy": nil,
 							"supportsSplitShipping":         true,
 						},
 						"deliveryExpectations":  map[string]interface{}{"deliveryExpectationLines": []interface{}{}},
@@ -3046,7 +3039,6 @@ func processCardFull(cc, mes, ano, cvv, siteURL string, prodOverride *ProductRes
 							}},
 							"noDeliveryRequired":            []interface{}{},
 							"useProgressiveRates":           false,
-							"prefetchShippingRatesStrategy": nil,
 							"supportsSplitShipping":         true,
 						},
 						"deliveryExpectations":  map[string]interface{}{"deliveryExpectationLines": []interface{}{}},
